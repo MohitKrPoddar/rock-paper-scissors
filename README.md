@@ -38,5 +38,8 @@ rock-paper-scissors/
 - Conditional Statements
 - Random Number Generation
 
+## Live link
+ https://mohitkrpoddar.github.io/rock-paper-scissors/
+ 
 ## Author
 Mohit Poddar
