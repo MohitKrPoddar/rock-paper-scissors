@@ -66,3 +66,29 @@ img {
     padding: 1rem;
     border-radius: 1rem;
 }
+
+#reset-btn {
+    background-color: #081b31;
+    color: white;
+    font-size: 1.25rem;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    margin-top: 5rem;
+}
+
+#reset-btn:hover {
+    background-color: #1a3a63;
+}
+.choice {
+    transition: transform 0.2s;
+}
+
+.choice:hover {
+    transform: scale(1.1);
+}
+
+.clicked {
+    transform: scale(0.9);
+}
